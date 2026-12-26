@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#260810">
+  <title>معاينة الهدية — إلى هنونتي</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body data-preview="true">
+  <div class="starfield" aria-hidden="true"></div>
+  <main id="app">
+    <section class="screen active" id="password-screen">
+      <div class="ornament">✦</div>
+      <p class="eyebrow">A GIFT FROM THE HEART</p>
+      <h1 class="hero-title">إلى هنونتي</h1>
+      <p class="subline">فيه مفاجأة صغيرة مستنياكي ❤️</p>
+      <form id="password-form" class="password-form">
+        <label class="sr-only" for="password-input">كلمة المرور</label>
+        <input id="password-input" type="password" inputmode="numeric" autocomplete="off" placeholder="اكتبي كلمة المرور" aria-label="كلمة المرور">
+        <button class="gold-button" type="submit">دخول</button>
+        <p id="password-error" class="error-message" role="alert"></p>
+      </form>
+      <span class="signature">مؤمن ❤️</span>
+    </section>
+
+    <section class="screen" id="countdown-screen">
+      <p class="eyebrow">A NEW CHAPTER IS WAITING</p>
+      <h1 class="section-title">الهدية مستنياكي يا هنونتي</h1>
+      <p class="subline">لسه شوية ونبدأ سنة جديدة سوا...</p>
+      <div class="countdown" aria-label="الوقت المتبقي">
+        <div class="time-unit"><strong id="days">000</strong><span>الأيام</span></div>
+        <div class="time-unit"><strong id="hours">00</strong><span>الساعات</span></div>
+        <div class="time-unit"><strong id="minutes">00</strong><span>الدقائق</span></div>
+        <div class="time-unit"><strong id="seconds">00</strong><span>الثواني</span></div>
+      </div>
+      <div class="teaser-wrap"><p id="teaser" class="teaser">مش كل الهدايا بتتلف في ورق... فيه هدايا بتتكتب من القلب ❤️</p></div>
+      <p class="opening-time">ميعاد فتح الهدية: يوم 1/1/2027 الساعة 12 منتصف الليل، ليلة 31 ديسمبر ❤️</p>
+      <span class="signature">مؤمن ❤️</span>
+    </section>
+
+    <section class="screen celebration" id="welcome-screen">
+      <p class="english-title">HAPPY NEW YEAR</p>
+      <h1 class="hanonty">Hanonty</h1>
+      <p class="arabic-highlight">سنة جديدة، وبداية جديدة مع بعض ❤️</p>
+      <button class="gold-button" id="open-gift-start">افتحي هديتك ❤️</button>
+    </section>
+
+    <section class="screen" id="envelope-screen">
+      <p class="eyebrow">A LITTLE SOMETHING FOR YOU</p>
+      <h2 class="section-title">هدية صغيرة من مؤمن</h2>
+      <p class="subline">اضغطي على الظرف علشان تفتحي رسالتك ❤️</p>
+      <button class="envelope-button" id="envelope" aria-label="افتحي الظرف">
+        <span class="envelope-back"></span>
+        <span class="letter-peek"></span>
+        <span class="envelope-flap"></span>
+        <span class="envelope-front"></span>
+        <span class="seal">♥</span>
+        <span class="envelope-label">إلى هنونتي</span>
+      </button>
+      <button class="outline-button" id="open-letter-button">افتحي الهدية</button>
+    </section>
+
+    <section class="screen letter-screen" id="letter-screen">
+      <article class="letter-paper">
+        <div class="paper-corner">✦</div>
+        <p>كل سنه وانتي طيبه يا عمري ❤️❤️</p>
+        <p>كل سنه وانتي معايا يا اجمل شئ في عمري 👸</p>
+        <p>سنه خلصت وكانت احسن سنه في حياتي علشان عرفتك فيها 💝 ربنا يخليكي ليا وميحرمنيش منك يااااارب 🤲😘 ربنا يجعلها سنه سعيده عليا وعليكي ونفضل مع بعض سوا فيها ولاخر العمر يارب وهفضل جنبك وسندك وضهرك طول العمر ان شاء الله وربنا يقدرني علي كده ان شاء الله😍 بحبك اوي يا عمري 😍</p>
+        <div class="letter-signature" id="letter-signature" aria-label="مؤمنكـــ ❤️">مؤمنكـــ ❤️</div>
+      </article>
+      <button class="gold-button next-button" id="to-wishes">كمّلي يا هنونتي ❤️</button>
+    </section>
+
+    <section class="screen wishes-screen" id="wishes-screen">
+      <p class="eyebrow">FIVE WISHES FOR US</p>
+      <h2 class="section-title">خمس أمنيات من قلبي لينا</h2>
+      <p class="subline">كل كارت جواه أمنية من قلبي ❤️</p>
+      <div class="wish-grid">
+        <button class="wish-card" aria-expanded="false"><span class="wish-title">الأمنية 1 ✦</span><span class="wish-text">انا احنا نتجوز ونفضل مع بعض طول العمر</span></button>
+        <button class="wish-card" aria-expanded="false"><span class="wish-title">الأمنية 2 ✦</span><span class="wish-text">احضنك وابوسك واعوضك عن كل حاجه حصلتلك في حياتك</span></button>
+        <button class="wish-card" aria-expanded="false"><span class="wish-title">الأمنية 3 ✦</span><span class="wish-text">اتمني ان احنا نفضل نحاول نقلل من الكلام علشان منغضبش ربنا وربنا يعوضنا عن صبرنا ده ان احنا نتجوز</span></button>
+        <button class="wish-card" aria-expanded="false"><span class="wish-title">الأمنية 4 ✦</span><span class="wish-text">اتمني ان انتي تتطلعي من الاوائل وتبقي شاطره اوي</span></button>
+        <button class="wish-card" aria-expanded="false"><span class="wish-title">الأمنية 5 ✦</span><span class="wish-text">اتمني ان انتي تفضلي جنبي ومساعداني في كل حاجه في الحياه ونعيش الحياه سوا مع بعض</span></button>
+      </div>
+      <button class="gold-button next-button" id="to-question">لسه حاجة أخيرة ❤️</button>
+    </section>
+
+    <section class="screen question-screen" id="question-screen">
+      <p class="eyebrow">ONE LAST QUESTION</p>
+      <h2 class="question-title">نكمل 2027 سوا... ولا لآخر العمر؟ ❤️</h2>
+      <div class="answer-buttons">
+        <button class="gold-button" id="forever-button">لآخر العمر ❤️</button>
+        <button class="outline-button" id="joke-button">نكمل 2027 بس</button>
+      </div>
+      <p id="joke-message" class="joke-message" aria-live="polite"></p>
+    </section>
+
+    <section class="screen celebration final-screen" id="final-screen">
+      <div class="final-sparkle">✦</div>
+      <p class="english-title">HAPPY NEW YEAR</p>
+      <h1 class="hanonty">Hanonty</h1>
+      <p class="arabic-highlight">سنة جديدة، وبداية جديدة مع بعض ❤️</p>
+      <p class="final-from">بحبك — مؤمن ❤️</p>
+    </section>
+  </main>
+</body>
+</html>
